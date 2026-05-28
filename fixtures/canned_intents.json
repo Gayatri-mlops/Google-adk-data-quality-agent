@@ -1,0 +1,5 @@
+{
+  "salesforce_crm": "Migrating our customer data to Salesforce CRM. email, full_name, and phone are required fields downstream. We're SOC2-audited so PII handling is critical.",
+  "analytics_warehouse": "Loading to BigQuery for our quarterly analytics review. This is internal data only. Don't worry about deduplication — our dbt pipeline handles that downstream.",
+  "hipaa_migration": "We're an acquired healthcare startup integrating customer data into our parent company's HIPAA-compliant data warehouse. PHI handling is paramount."
+}

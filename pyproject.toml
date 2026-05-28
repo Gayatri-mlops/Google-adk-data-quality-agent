@@ -1,0 +1,20 @@
+[project]
+name = "adk-migration-readiness"
+version = "0.1.0"
+description = "A data migration readiness agent built with Google ADK 2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk~=2.0",
+    "pandas",
+    "pydantic>=2.0",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
