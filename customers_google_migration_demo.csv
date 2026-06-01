@@ -1,0 +1,21 @@
+customer_id,name,email,phone,age,signup_date,revenue,city,account_status
+1,Alice Johnson,alice@test.com,617-555-1234,25,2024-01-01,120.5,Boston,Active
+2,Bob Smith,,5551234567,34,2024-02-11,5000.0,Cambridge,Active
+3,Charlie Lee,wrong-email,123,150,2027-01-01,80.0,Boston,Active
+4,Diana Patel,diana@test.com,6175559999,29,2024-03-20,240.75,New York,Active
+5,Ethan Brown,ethan@test.com,617-555-1111,,2024-04-05,300.0,Boston,Inactive
+6,Fatima Khan,fatima@test,+1-617-555-2222,41,2023-12-15,-50.0,Chicago,Active
+7,George Miller,george@test.com,617-555-3333,-3,2024-01-31,175.25,,Active
+8,Hannah Wilson,hannah@test.com,617-555-4444,32,not-a-date,220.0,Boston,Pending
+9,Ivan Garcia,ivan@test.com,617-555-5555,28,2024-05-12,99999.99,Austin,Active
+10,Julia Roberts,julia@test.com,617-555-6666,37,2024-06-01,450.0,Seattle,Unknown
+10,Julia Roberts Duplicate,julia@test.com,617-555-6666,37,2024-06-01,450.0,Seattle,Active
+12,Kevin O'Neil,kevin.oneil@example.com,6175557777,44,2024-02-28,,Boston,Active
+13,Lina Chen,lina@example.com,,31,2024-13-01,610.1,San Francisco,Active
+14,Maya Singh,maya@example.com,617-555-8888,0,2024-03-15,99.99,Boston,Active
+15,Noah Davis,noah@example.com,617-555-9999,86,2024-07-22,780.2,Boston,
+16,Olivia Martin,olivia@example.com,617-555-0000,27,2024-08-01,N/A,Miami,Active
+17,Peter Parker,peter@example.com,617-555-1212,30,2024-02-30,320.0,Queens,Active
+18,Quinn Adams,quinn@example.com,1111111111,120,2024-01-05,150.0,Boston,Active
+19,Ravi Kumar,ravi@example.com,617-555-3434,52,2024-04-17,0.0,Cambridge,Inactive
+20,Sara Ahmed,sara@@example.com,617-555-5656,24,2024-05-09,210.0,Boston,Active

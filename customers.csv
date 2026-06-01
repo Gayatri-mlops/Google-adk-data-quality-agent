@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 customer_id,name,email,phone,age,signup_date,revenue
 1,Alice Johnson,alice@test.com,617-555-1234,25,2024-01-01,120.50
 2,Bob Smith,,5551234567,34,2024-02-11,5000.00
 3,Charlie Lee,wrong-email,123,150,2027-01-01,80.00
 4,Diana Patel,diana@test.com,6175559999,29,2024-03-20,240.75
+=======
+customer_id,name,email,phone,age,signup_date,revenue
+1,Alice Johnson,alice@test.com,617-555-1234,25,2024-01-01,120.50
+2,Bob Smith,,5551234567,34,2024-02-11,5000.00
+3,Charlie Lee,wrong-email,123,150,2027-01-01,80.00
+4,Diana Patel,diana@test.com,6175559999,29,2024-03-20,240.75
+>>>>>>> 6b29a21 (Initial secure data migration readiness agent)
 5,Ethan Brown,ethan@test.com,617-555-1111,,2024-04-05,300.00
